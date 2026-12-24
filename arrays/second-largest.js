@@ -4,8 +4,8 @@ const rl = readline.createInterface({
     output: process.stdout
 })
 rl.question("Enter the numbers :", (input) => {
-    let arr = input.split(" ").map(Number)
-    let l = arr[0]
+    let arr = input.trim().split(/\s+/).map(Number)
+    let l = -Infinity
     let sl = -Infinity
     for(let i=0;i<arr.length;i++){
         if(arr[i]>l){
@@ -14,6 +14,10 @@ rl.question("Enter the numbers :", (input) => {
         } else if(arr[i]>sl && arr[i]<l){
             sl = arr[i]
         }
-    }       console.log(sl)
+    }       if (sl === -Infinity) {
+        console.log("Second largest does not exist");
+    } else {
+        console.log("Second largest =", sl);
+    }
             rl.close()
 })

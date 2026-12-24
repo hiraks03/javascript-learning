@@ -7,6 +7,9 @@ rl.question("Enter string: ", (str) => {
     let freq = {}
     for(let i=0;i<str.length;i++){
         let ch = str[i]
+        if(ch===" "){
+            continue
+        }
             if(freq[ch]){
                 freq[ch]++
             } else {
@@ -22,6 +25,7 @@ rl.question("Enter string: ", (str) => {
         for(let key in freq){
             if(freq[key]===max){
                 console.log(key)
+                //break
             }
         }
         rl.close()

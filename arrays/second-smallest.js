@@ -4,9 +4,9 @@ const rl = readline.createInterface({
     output:process.stdout
 })
 rl.question("Enter the numbers :", (input) => {
-    let arr = input.split(" ").map(Number)
-    let s = arr[0]
-    let ss = arr[1]
+    let arr = input.trim().split(/\s+/).map(Number)
+    let s = Infinity
+    let ss = Infinity
     for(let i=0;i<arr.length;i++){
         if(arr[i]<s){
             ss = s
@@ -14,6 +14,10 @@ rl.question("Enter the numbers :", (input) => {
         } else if(arr[i]<ss && arr[i]>s){
             ss = arr[i]
         }
-    }   console.log(ss)
+    }    if (ss === Infinity) {
+        console.log("Second smallest does not exist");
+    } else {
+        console.log("Second smallest =", ss);
+    }
         rl.close()
 })

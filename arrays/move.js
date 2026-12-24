@@ -1,4 +1,4 @@
-const readline = require("readline")
+const readline = require("readline") //moves all 0 to the end
 const rl = readline.createInterface({
     input: process.stdin,
     output: process.stdout

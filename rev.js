@@ -1,3 +1,4 @@
+//revision file
 let arr = [4, 8, 12, 16, 20, 24]; // create narr w/nos > avg
 let narr = [];
 let sum = 0

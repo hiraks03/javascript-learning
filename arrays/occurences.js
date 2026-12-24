@@ -1,4 +1,3 @@
-const { stdin } = require("process")
 const readline = require("readline")
 const rl = readline.createInterface({
     input: process.stdin,
@@ -7,9 +6,9 @@ const rl = readline.createInterface({
 rl.question("Enter n :", (n) => {
     rl.question("Enter the numbers :", (input) => {
         rl.question("Count Occurences :", (occ) => {
-            let arr = input.split(" ").map(Number)
+            let arr = input.trim().split(/\s+/).map(Number)
             let count = 0
-            for(let i=0;i<arr.length;i++){
+            for(let i=0;i<Number(n);i++){
                 if(arr[i]===Number(occ)){
                     count++
                 }

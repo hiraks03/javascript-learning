@@ -1,4 +1,3 @@
-const { stderr, stdin, stdout } = require("process")
 const readline = require("readline")
 const rl = readline.createInterface({
     input: process.stdin,
@@ -6,9 +5,9 @@ const rl = readline.createInterface({
 })
 rl.question("Enter n :", (n) => {
     rl.question("Enter the numbers :", (input) => {
-        let arr = input.split(" ").map(Number)
+        let arr = input.trim().split(/\s+/).map(Number)
         let rev = []
-        for(let i=arr.length-1;i>=0;i--){
+        for(let i=Number(n)-1;i>=0;i--){
             rev.push(arr[i])
         }   console.log("Reversed =", rev)
             rl.close()

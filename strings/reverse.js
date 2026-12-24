@@ -4,9 +4,10 @@ const rl = readline.createInterface({
     output: process.stdout
 })
 rl.question("Enter string: ", (str) => {
-    let w = ""
+    let reversed = ""
     for(let i=str.length-1;i>=0;i--){
-        w += str[i]
-    } console.log(w)
-      rl.close()
+        reversed += str[i]
+    }
+    console.log("Reversed -", reversed)
+    rl.close()
 })

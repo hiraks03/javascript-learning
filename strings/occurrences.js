@@ -7,6 +7,9 @@ rl.question("Enter the string :", (str) => {
     let freq = {}
     for(let i=0;i<str.length;i++){
         let ch = str[i]
+        if(ch===" "){
+            continue
+        }
         if(freq[ch]){
             freq[ch]++
         } else {
@@ -14,7 +17,7 @@ rl.question("Enter the string :", (str) => {
         }
     }
     for(let key in freq){
-        if(freq[key]===2){
+        if(freq[key]>=2){
             console.log(key)
         }
     }       rl.close()

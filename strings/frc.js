@@ -15,7 +15,7 @@ rl.question("Enter string: ", (str) => {
         }
         for(let i=0;i<str.length;i++){
             let ch = str[i]
-            if(freq[ch]===2){
+            if(freq[ch]>=2){
                 console.log(ch)
                 break
             } 

@@ -5,18 +5,18 @@ const rl = readline.createInterface({
 })
 rl.question("Enter string: ", (str) => {
     let freq = {}
+    let mstr = ""
     for(let i=0;i<str.length;i++){
         let ch = str[i]
-        if(freq[ch]){
-            freq[ch]++
-        } else {
-            freq[ch] = 1
+        if(ch===" "){
+            mstr+=ch
+            continue
+        }
+        if(!freq[ch]){
+            freq[ch]=1
+            mstr+=ch
         }
     }
-    let nstr = ""
-    for(let key in freq){
-            nstr += key
-    }
-    console.log(nstr)
+    console.log(mstr)
     rl.close()
 })

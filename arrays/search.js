@@ -1,4 +1,3 @@
-const { stdin, stdout } = require("process")
 const readline = require("readline")
 const rl = readline.createInterface({
     input: process.stdin,
@@ -7,17 +6,18 @@ const rl = readline.createInterface({
 rl.question("Enter n :", (n) => {
     rl.question("Enter array :", (input) => {
         rl.question("Search :", (search) => {
-            let arr = input.split(" ").map(Number)
-            let count = 0
-            for(let i=0;i<arr.length;i++){
+            let arr = input.trim().split(/\s+/).map(Number)
+            let found = false
+            for(let i=0;i<Number(n);i++){
                 if(arr[i]===Number(search)){
                     console.log("Found")
-                } if(arr[i]!==Number(search)) {
-                    count++
-                } if(count===arr.length){
-                    console.log("Not Found")
-                }
-            }    rl.close()
+                    found = true
+                    break
+                } 
+             }   if(found===false){
+                console.log("Not found")
+            }
+             rl.close()
         })
     })
 })

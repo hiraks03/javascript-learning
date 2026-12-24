@@ -7,6 +7,9 @@ rl.question("Enter string: ", (str) => {
     let freq = {}
     for(let i=0;i<str.length;i++){
         let ch = str[i]
+        if(ch===" "){
+            continue
+        }
             if(freq[ch]){
                 freq[ch]++
             } else {

@@ -3,8 +3,8 @@ const rl = readline.createInterface({
     input: process.stdin,
     output: process.stdout
 })
-rl.question("Enter string: ", (str) => {
-    rl.question("Enter string :", (nstr) => {
+rl.question("Enter first string: ", (str) => {
+    rl.question("Enter second string :", (nstr) => {
         let freq = {}
         for(let i=0;i<str.length;i++){
             let ch = str[i]
