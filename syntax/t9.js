@@ -1,4 +1,4 @@
-function greet(){
-    console.log(1+2)
+function greet() {
+  console.log(1 + 2);
 }
 greet();

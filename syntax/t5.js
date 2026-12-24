@@ -1,6 +1,6 @@
-let i=0;
+let i = 0;
 
-while(i<7){
-    console.log(i);
-    i++;
+while (i < 7) {
+  console.log(i);
+  i++;
 }

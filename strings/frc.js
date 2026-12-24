@@ -1,24 +1,24 @@
-const readline = require("readline")
+const readline = require("readline");
 const rl = readline.createInterface({
-    input: process.stdin,
-    output: process.stdout
-})
+  input: process.stdin,
+  output: process.stdout,
+});
 rl.question("Enter string: ", (str) => {
-    let freq = {}
-    for(let i=0;i<str.length;i++){
-        let ch = str[i]
-            if(freq[ch]){
-                freq[ch]++
-            } else {
-                freq[ch] = 1
-            } 
-        }
-        for(let i=0;i<str.length;i++){
-            let ch = str[i]
-            if(freq[ch]>=2){
-                console.log(ch)
-                break
-            } 
-        }
-        rl.close()
-    })
+  let freq = {};
+  for (let i = 0; i < str.length; i++) {
+    let ch = str[i];
+    if (freq[ch]) {
+      freq[ch]++;
+    } else {
+      freq[ch] = 1;
+    }
+  }
+  for (let i = 0; i < str.length; i++) {
+    let ch = str[i];
+    if (freq[ch] >= 2) {
+      console.log(ch);
+      break;
+    }
+  }
+  rl.close();
+});

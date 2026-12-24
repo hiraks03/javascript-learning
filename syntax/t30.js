@@ -1,8 +1,8 @@
-let freq = {}
-let ch = "a"
-if(freq[ch]){
-    freq[ch]++
+let freq = {};
+let ch = "a";
+if (freq[ch]) {
+  freq[ch]++;
 } else {
-    freq[ch] = 1
+  freq[ch] = 1;
 }
-console.log(freq)
+console.log(freq);
