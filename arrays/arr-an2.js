@@ -2,7 +2,7 @@ let arr = [15, 3, 8, 22, 7, 22, 10, 5, 18];
 let l = arr[0];
 let s = arr[0];
 let sl = -Infinity;
-let ss = arr[1];
+let ss = Infinity;
 let sum = 0;
 let even = 0;
 let odd = 0;
@@ -28,6 +28,12 @@ for (let i = 0; i < arr.length; i++) {
     odd++;
   }
   sum += arr[i];
+}
+if (sl === -Infinity) {
+  sl = "Does not exist";
+}
+if (ss === Infinity) {
+  ss = "Does not exist";
 }
 let avg = sum / arr.length;
 let narr = [];

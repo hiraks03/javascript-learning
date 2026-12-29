@@ -6,7 +6,8 @@ let narr = [];
 for (let i = 0; i < arr.length; i++) {
   if (arr[i] > l) {
     l = arr[i];
-  } else if (arr[i] < s) {
+  }
+  if (arr[i] < s) {
     s = arr[i];
   }
   sum += arr[i];

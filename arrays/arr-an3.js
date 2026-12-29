@@ -5,7 +5,7 @@ const rl = readline.createInterface({
 });
 rl.question("Enter n :", (n) => {
   rl.question("Enter array :", (input) => {
-    let arr = input.split(" ").map(Number);
+    let arr = input.trim().split(/\s+/).map(Number);
     let sum = 0;
     let l = arr[0];
     let s = arr[0];
@@ -13,7 +13,7 @@ rl.question("Enter n :", (n) => {
     let even = 0;
     let pos = 0;
     let neg = 0;
-    for (let i = 0; i < arr.length; i++) {
+    for (let i = 0; i < Number(n); i++) {
       sum += arr[i];
       if (arr[i] > l) {
         sl = l;

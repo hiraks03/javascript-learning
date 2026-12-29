@@ -4,7 +4,7 @@ const rl = readline.createInterface({
   output: process.stdout,
 });
 rl.question("Enter the numbers :", (input) => {
-  let arr = input.split(" ").map(Number);
+  let arr = input.trim().split(/\s+/).map(Number);
   let result = [];
   let count = 0;
   for (let i = 0; i < arr.length; i++) {
