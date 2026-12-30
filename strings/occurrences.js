@@ -18,7 +18,10 @@ rl.question("Enter the string :", (str) => {
   }
   for (let key in freq) {
     if (freq[key] >= 2) {
-      console.log(key);
+      console.log(key, ":", freq[key]);
+    } else {
+      console.log("No Occurrences");
+      break;
     }
   }
   rl.close();

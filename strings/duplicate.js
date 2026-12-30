@@ -18,7 +18,10 @@ rl.question("Enter string: ", (str) => {
   }
   for (let key in freq) {
     if (freq[key] > 1) {
-      console.log(key);
+      console.log(key, ":", freq[key]);
+    } else {
+      console.log("No Duplicates");
+      break;
     }
   }
   rl.close();

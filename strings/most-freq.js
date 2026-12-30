@@ -23,9 +23,12 @@ rl.question("Enter string: ", (str) => {
     }
   }
   for (let key in freq) {
-    if (freq[key] === max) {
+    if (freq[key] > max) {
       console.log(key);
       //break
+    } else {
+      console.log("No max frequency letters");
+      break;
     }
   }
   rl.close();

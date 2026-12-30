@@ -7,16 +7,23 @@ rl.question("Enter string: ", (str) => {
   let freq = {};
   for (let i = 0; i < str.length; i++) {
     let ch = str[i];
-    if (freq[ch]) {
-      freq[ch]++;
+    if (ch === " ") {
+      continue;
     } else {
-      freq[ch] = 1;
+      if (freq[ch]) {
+        freq[ch]++;
+      } else {
+        freq[ch] = 1;
+      }
     }
   }
   for (let i = 0; i < str.length; i++) {
     let ch = str[i];
     if (freq[ch] === 1) {
       console.log(ch);
+      break;
+    } else {
+      console.log("No Non Repeating Character");
       break;
     }
   }

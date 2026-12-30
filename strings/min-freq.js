@@ -26,6 +26,9 @@ rl.question("Enter string: ", (str) => {
     if (freq[key] === min) {
       console.log(key);
       //break
+    } else {
+      console.log("No minimum frequency letters");
+      break;
     }
   }
   rl.close();
