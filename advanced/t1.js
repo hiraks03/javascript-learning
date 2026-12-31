@@ -1,0 +1,11 @@
+let number = [10, 20, 30];
+let copy = [...number];
+let copy2 = number;
+copy2.push(40);
+copy.push(50);
+console.log(number);
+console.log(copy);
+console.log(copy2);
+console.log(...number);
+console.log(...copy);
+console.log(...copy2);
